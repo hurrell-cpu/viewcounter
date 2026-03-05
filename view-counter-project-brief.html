@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>View Counter - Project Brief</title>
+  <style>
+    :root { --text:#111827; --muted:#4b5563; --line:#e5e7eb; --accent:#0f766e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:var(--text); background:#fff; }
+    .page { max-width:900px; margin:0 auto; padding:28px; }
+    h1 { margin:0 0 4px; font-size:28px; }
+    .subtitle { margin:0 0 20px; color:var(--muted); }
+    h2 { margin:24px 0 8px; padding-bottom:6px; border-bottom:1px solid var(--line); font-size:18px; color:#0b3d3a; }
+    ul { margin:6px 0 10px 20px; }
+    li { margin:4px 0; }
+    .label { font-weight:700; }
+    .block { margin:8px 0 12px; }
+    .note { color:var(--muted); font-size:12px; margin-top:14px; }
+    a { color:#0f766e; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; }
+    th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+    th { background:#f8fafc; }
+    @media print {
+      body { margin:0; }
+      .page { padding:14mm; }
+      a { color:inherit; text-decoration:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>View Counter - Project Brief</h1>
+    <p class="subtitle">Prepared for branding and marketing strategy</p>
+
+    <h2>1. Project Overview</h2>
+    <div class="block"><span class="label">Plugin name (working title if any):</span> View Counter (working/production name)</div>
+    <div class="block"><span class="label">One-sentence description:</span> A privacy-first WordPress plugin that tracks and reports accurate post/page/CPT view counts inside WordPress, with lightweight performance, strong filtering, and business-ready reporting.</div>
+    <div class="block"><span class="label">Core problem it solves:</span> WordPress site owners often need simple, reliable per-content view analytics (post/page/CPT views) without the complexity, privacy concerns, or external dependencies of Google Analytics-style tools.</div>
+    <div class="block"><span class="label">Why this problem matters:</span>
+      <ul>
+        <li>Editorial teams need fast answers to what content is working.</li>
+        <li>Site owners want on-site metrics without third-party scripts/cookies.</li>
+        <li>Cached sites need view counting that remains accurate under different caching setups.</li>
+        <li>Many existing view-counter plugins are outdated, limited, or lack modern reporting/export workflows.</li>
+      </ul>
+    </div>
+
+    <h2>2. Target Audience</h2>
+    <div class="block"><span class="label">Primary audience:</span>
+      <ul>
+        <li>WordPress publishers/bloggers</li>
+        <li>Content marketers</li>
+        <li>Small business site owners</li>
+        <li>Editorial teams managing content-heavy sites</li>
+        <li>Agencies managing multiple WordPress sites</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Secondary audience (if any):</span>
+      <ul>
+        <li>Developers building client sites needing most-viewed queries and display hooks</li>
+        <li>Membership/community sites wanting on-site popularity metrics</li>
+        <li>Media/news sites needing quick editorial trend visibility</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Skill level:</span> Beginner to intermediate site owners; advanced admins/agency users; developers.</div>
+    <div class="block"><span class="label">Pain points:</span>
+      <ul>
+        <li>Google Analytics is too broad/complex when they just need per-post views.</li>
+        <li>Third-party analytics can create privacy/compliance overhead.</li>
+        <li>Existing plugins may not handle caching/bots well.</li>
+        <li>No easy import path from legacy view plugins.</li>
+        <li>No clear, shareable internal reports for stakeholders.</li>
+        <li>Performance concerns on larger sites.</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">What they are currently using instead:</span>
+      <ul>
+        <li>Post Views Counter</li>
+        <li>WP-PostViews</li>
+        <li>Google Analytics + MonsterInsights</li>
+        <li>Independent Analytics</li>
+        <li>No tooling/manual editorial guesswork</li>
+      </ul>
+    </div>
+
+    <h2>3. Product Details</h2>
+    <div class="block"><span class="label">Key features:</span>
+      <ul>
+        <li>Tracks views for selected post types (posts, pages, CPTs)</li>
+        <li>3 counting modes: PHP, JavaScript (AJAX), REST API</li>
+        <li>Bot/user/role/IP(CIDR) exclusions + count interval</li>
+        <li>Admin Views column, publish-box count, manual adjustment</li>
+        <li>Frontend display via shortcode/block/auto positions</li>
+        <li>Dashboard widget + dedicated plugin analytics dashboard</li>
+        <li>Reporting tab with date ranges, KPIs, trends, top content, breakdowns</li>
+        <li>CSV/JSON export + PDF-print export</li>
+        <li>Scheduled reports (Pro-gated)</li>
+        <li>Import diagnostics + dry-run + one-click migration tools</li>
+        <li>REST endpoints + developer helper functions</li>
+        <li>Multisite-ready + translation-ready</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Unique features:</span>
+      <ul>
+        <li>Purpose-built for post/page/CPT view intelligence (not full analytics bloat)</li>
+        <li>Privacy-first and fully local data storage</li>
+        <li>Modern migration tools with diagnostics and dry run</li>
+        <li>Cache-compatible multi-mode tracking</li>
+        <li>Pro-ready licensing and feature gating architecture</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Tech stack:</span> WordPress plugin (PHP), WP hooks/REST/Cron, MySQL daily aggregate tables, Pro add-on license manager with cached remote validation.</div>
+    <div class="block"><span class="label">Integrations:</span> Imports from WP-PostViews, Post Views Counter, Statify, Page Views Count; WPML/Polylang compatibility; multisite support; REST/developer hooks.</div>
+    <div class="block"><span class="label">Current stage:</span> Advanced MVP / private beta; functional in real WP environment; Pro licensing scaffold implemented.</div>
+
+    <h2>4. Competitive Landscape</h2>
+    <div class="block"><span class="label">Top 3 competitors:</span>
+      <ul>
+        <li>Post Views Counter</li>
+        <li>WP-PostViews</li>
+        <li>Independent Analytics</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">What they do well:</span>
+      <ul>
+        <li>Post Views Counter: known brand, privacy-first local counting</li>
+        <li>WP-PostViews: simple and familiar legacy utility</li>
+        <li>Independent Analytics: polished UX and broader reporting</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Where they are weak:</span>
+      <ul>
+        <li>Post Views Counter: weaker premium differentiation narrative for some buyers</li>
+        <li>WP-PostViews: legacy UX/architecture and less modern reporting/import workflows</li>
+        <li>Independent Analytics: broader toolset than needed for pure view-count workflows</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Pricing comparison:</span>
+      <table>
+        <thead><tr><th>Product</th><th>Entry</th><th>Mid</th><th>Top</th><th>Model</th></tr></thead>
+        <tbody>
+          <tr><td>View Counter (proposed)</td><td>$59/yr (1 site)</td><td>$149/yr (5 sites)</td><td>$299/yr (unlimited)</td><td>Freemium + annual</td></tr>
+          <tr><td>Independent Analytics</td><td>$49/yr (1 site)</td><td>$79/yr (3 sites)</td><td>$199/yr (unlimited)</td><td>Freemium + annual/lifetime</td></tr>
+          <tr><td>Post Views Counter</td><td>Free core</td><td>Pro available</td><td>Vendor-site dependent</td><td>Freemium</td></tr>
+          <tr><td>WP-PostViews</td><td>Free</td><td>-</td><td>-</td><td>Free utility</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>5. Monetization Plan</h2>
+    <div class="block"><span class="label">Free vs paid features:</span>
+      <ul>
+        <li><strong>Free:</strong> core counting, basic reporting/dashboard/exports, basic imports, recent historical import windows.</li>
+        <li><strong>Paid:</strong> advanced_reporting, scheduled_reports, pdf_branding, advanced_imports, plus future advanced exports/webhooks/WP-CLI/rollups.</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Pricing model:</span> Freemium + annual subscriptions. Tiers: Single (1), Multi (5), Agency (Unlimited). Suggested 20-30% renewal discount.</div>
+    <div class="block"><span class="label">Long-term revenue vision:</span>
+      <ul>
+        <li>Phase 1: recurring Pro upgrades from WP plugin funnel</li>
+        <li>Phase 2: agency-heavy growth through Multi/Agency plans</li>
+        <li>Phase 3: paid add-ons (alerts, WooCommerce views, advanced exports)</li>
+        <li>Phase 4: full account portal + mature license/customer ops</li>
+      </ul>
+    </div>
+
+    <h2>6. Brand Direction (Optional if known)</h2>
+    <div class="block"><span class="label">Desired tone:</span> Clear, practical, premium, no-bloat, privacy-first, trustworthy.</div>
+    <div class="block"><span class="label">Brand inspirations:</span> Product clarity and usefulness over hype; simple “just the numbers you need” positioning.</div>
+    <div class="block"><span class="label">Long-term vision:</span> Productized WordPress software business with recurring revenue; agency-friendly, potentially acquisition-ready later.</div>
+
+    <h2>7. Growth Goals</h2>
+    <div class="block"><span class="label">Revenue target (12 months):</span>
+      <ul>
+        <li>Conservative: $25k-$50k ARR</li>
+        <li>Realistic: $75k-$150k ARR</li>
+        <li>Stretch: $250k+ ARR</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">User target (12 months):</span>
+      <ul>
+        <li>Free installs: 5,000-20,000 active installs</li>
+        <li>Paying customers: 250-1,000</li>
+        <li>Agency customers: 25-150</li>
+      </ul>
+    </div>
+    <div class="block"><span class="label">Distribution channels planned:</span>
+      <ul>
+        <li>WordPress.org plugin listing (primary)</li>
+        <li>SEO/content (comparison + migration + setup pages)</li>
+        <li>YouTube/tutorial workflows</li>
+        <li>Affiliates + WP review ecosystem</li>
+        <li>Agency partnerships</li>
+        <li>Email funnel from free plugin users</li>
+        <li>Retargeting ads after conversion baseline is proven</li>
+      </ul>
+    </div>
+
+    <p class="note">Sources for competitor pricing/context used in the original brief: Independent Analytics pricing page, WP.org plugin pages for Post Views Counter and WP-PostViews, MonsterInsights pricing as broad benchmark.</p>
+  </div>
+</body>
+</html>

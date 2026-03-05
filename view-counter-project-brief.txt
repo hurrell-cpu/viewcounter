@@ -1,0 +1,141 @@
+VIEW COUNTER - PROJECT BRIEF
+Prepared for branding and marketing strategy
+
+1. PROJECT OVERVIEW
+- Plugin name (working title): View Counter
+- One-sentence description:
+  A privacy-first WordPress plugin that tracks and reports accurate post/page/CPT view counts inside WordPress with lightweight performance and business-ready reporting.
+- Core problem it solves:
+  WordPress owners need clear per-content performance metrics without relying on external analytics stacks that are complex, slow, or privacy-heavy.
+- Why this matters:
+  * Editorial and marketing teams need quick “what is working” visibility.
+  * Site owners want first-party/local data handling.
+  * Cache-heavy sites still need accurate counting.
+  * Existing view-counter tools are often limited in reporting and migration workflows.
+
+2. TARGET AUDIENCE
+- Primary audience:
+  * WordPress publishers/bloggers
+  * Content marketers
+  * Small business site owners
+  * Editorial teams
+  * Agencies managing multiple sites
+- Secondary audience:
+  * Developers implementing popular-content experiences
+  * Membership/community site operators
+  * Media/news sites requiring trend visibility
+- Skill level:
+  Beginner to advanced (including developers).
+- Pain points:
+  * GA-style tools are overkill for post-level view tracking.
+  * Privacy/compliance concerns with third-party analytics.
+  * Poor migration paths from legacy plugins.
+  * Limited built-in reporting/shareable outputs.
+  * Performance concerns on high-traffic sites.
+- What they use now:
+  * Post Views Counter
+  * WP-PostViews
+  * Google Analytics + add-ons
+  * Independent Analytics
+  * Manual editorial guesswork
+
+3. PRODUCT DETAILS
+- Key features:
+  * Count views for selected post types.
+  * Three counting modes: PHP, JavaScript, REST API.
+  * Exclusions: bots, logged-in users, roles, IP/CIDR.
+  * Count interval controls.
+  * Sortable Views column in wp-admin lists.
+  * Publish-box view count on edit screen.
+  * Manual count adjustment per post.
+  * Display via automatic placement, shortcode, and block.
+  * Dashboard widget and full plugin dashboard with charts.
+  * Reporting tab with date ranges, KPIs, top content, breakdowns.
+  * CSV/JSON export and PDF-print reporting output.
+  * Scheduled report workflow (Pro-gated).
+  * One-click imports + diagnostics + dry-run.
+  * Multisite-ready and translation-ready.
+  * Developer helpers and REST endpoints.
+- Unique differentiators:
+  * Focused on post/page/CPT view intelligence (not analytics bloat).
+  * Fully local/privacy-first operation.
+  * Flexible counting for cache compatibility.
+  * Modern migration tooling from legacy plugins.
+  * Pro-ready license/feature-gate architecture.
+- Tech stack:
+  * WordPress plugin (PHP)
+  * WordPress admin APIs, hooks, REST API, WP Cron
+  * MySQL aggregate tables for daily stats
+  * Pro add-on license manager with cached validation
+- Integrations/compatibility:
+  * Imports: WP-PostViews, Post Views Counter, Statify, Page Views Count
+  * Compatibility: Multisite, WPML/Polylang
+  * Developer integration via REST + helper functions
+- Current stage:
+  Advanced MVP / private beta with live functional feature set.
+
+4. COMPETITIVE LANDSCAPE
+- Top 3 competitors:
+  1) Post Views Counter
+  2) WP-PostViews
+  3) Independent Analytics (adjacent)
+- What they do well:
+  * Post Views Counter: recognized, privacy-first, straightforward.
+  * WP-PostViews: simple legacy utility and long-time usage.
+  * Independent Analytics: polished UX and broader analytics value.
+- Weaknesses/opportunity gaps:
+  * Post Views Counter: less differentiated premium reporting narrative.
+  * WP-PostViews: legacy UX and fewer modern workflows.
+  * Independent Analytics: broader than needed for pure view-count use cases.
+- Pricing comparison (positioning reference):
+  * View Counter proposed: $59 (1 site), $149 (5 sites), $299 (unlimited), annual.
+  * Independent Analytics Pro (official public pricing): lower entry and unlimited tiers.
+  * Post Views Counter / WP-PostViews: strong free presence, varied premium packaging.
+
+5. MONETIZATION PLAN
+- Free vs Paid split:
+  * Free:
+    - Core counting, exclusions, display tools
+    - Basic dashboard and reporting
+    - Basic CSV/JSON and unbranded PDF-print
+    - Basic imports and recent history windows
+  * Paid (Pro):
+    - advanced_reporting
+    - scheduled_reports
+    - pdf_branding
+    - advanced_imports (full historical windows)
+    - future: advanced exports, webhooks, WP-CLI, agency rollups
+- Pricing model:
+  Freemium + annual subscriptions (Single/Multi/Agency).
+- Long-term revenue vision:
+  * Build recurring plugin revenue via free-to-paid conversion.
+  * Expand agency tier value and retention.
+  * Add premium modules/integrations over time.
+
+6. BRAND DIRECTION
+- Desired tone:
+  Practical, premium, privacy-first, no-bloat, trustworthy.
+- Brand inspirations:
+  Clear utility positioning with strong product clarity and simple outcomes.
+- Long-term vision:
+  Durable WordPress software business with recurring revenue and potential acquisition optionality.
+
+7. GROWTH GOALS
+- 12-month revenue target:
+  * Conservative: $25k–$50k ARR
+  * Realistic: $75k–$150k ARR
+  * Stretch: $250k+ ARR
+- 12-month user target:
+  * Free installs: 5,000–20,000
+  * Paying customers: 250–1,000
+  * Agency customers: 25–150
+- Planned distribution channels:
+  * WordPress.org plugin directory
+  * SEO/content marketing
+  * Tutorial/video content
+  * Affiliates and WordPress review ecosystems
+  * Agency partnerships
+  * Email lifecycle from free users
+  * Retargeting after conversion baseline
+
+END OF BRIEF
